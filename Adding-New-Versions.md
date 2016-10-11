@@ -32,7 +32,11 @@ After the PR is merged, do the following:
 
 Remove local cask:
 
-`rm /usr/local/Library/Taps/caskroom/homebrew-cask/Casks/firefox-47.rb`
+```
+rm /usr/local/Homebrew/Library/Taps/caskroom/homebrew-cask/Casks/firefox-*
+rm /Users/dcaddigan/Library/Caches/Homebrew/Cask/firefox-*
+brew cask uninstall firefox-47 
+````
 
 Ensure local cask is not installable:
 
